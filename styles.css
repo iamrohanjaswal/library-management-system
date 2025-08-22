@@ -1,0 +1,122 @@
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    background:url("lib.jpg")no-repeat;
+    background-size: cover;
+    margin: 20px;
+    padding: 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #4CAF50;  /* Green */
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #45a049;  /* Darker green on hover */
+}
+
+.heading{
+    color:#2b8b30;
+    text-align: center;
+    text-decoration: double;
+    font-weight: bold;
+     text-shadow: 2px 2px 5px #000;
+}
+
+/* Headings */
+h1, h2, h3 {
+    text-align: center;
+    color: #333;
+}
+
+/* Forms */
+form {
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 8px;
+    width: 400px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+form input[type="text"],
+form input[type="date"],
+form input[type="submit"],
+form input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+
+form input[type="submit"] {
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+form input[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+/* Table */
+table {
+    border-collapse: collapse;
+    width: 90%;
+    margin: 20px auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+table th {
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* Links in table */
+table a {
+    text-decoration: none;
+    color: #2196F3;
+    margin: 0 5px;
+}
+
+table a:hover {
+    text-decoration: underline;
+}
+
+/* Centered links */
+a {
+    display: inline-block;
+    margin: 10px 0;
+    color: #2196F3;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Message styling */
+.message {
+    width: 400px;
+    margin: 10px auto;
+    padding: 10px;
+    background-color: #e7f3fe;
+    border-left: 6px solid #2196F3;
+}
